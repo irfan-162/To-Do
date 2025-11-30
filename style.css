@@ -1,0 +1,102 @@
+*{
+    margin : 0px;
+    padding: 0px;
+}
+body{
+    background-color: #305669;
+}
+.content{
+    margin: 1.5rem;
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+}
+.TaskList{
+    min-height: 85vh;
+    width: 50%;
+    border:2px solid #8ABEB9 ;
+    border-radius: 10px;
+    
+}
+.ongoingTask{
+    border-radius: 10px;
+    min-height: 85vh;
+    width: 50%;
+    border:2px solid #8ABEB9 ;
+}
+.input{
+    padding:1rem 0.5rem;
+    display: flex;
+    justify-content: space-around;
+}
+#task{
+    width: 70%;
+    padding: 15px 14px;
+    font-size: 16px;
+    border: 2px solid #8ABEB9;
+    color: #B7E5CD;
+    outline: none;
+    border-radius: 5px;
+    background: transparent;
+} 
+#iBtn{
+    padding: 17px 30px;
+    background-color: #305669;
+    border: 2px solid #8ABEB9;
+    border-radius: 15px;
+    color: #B7E5CD;
+    transition: 0.5s ease;
+}
+#iBtn:hover{
+    background-color: #8ABEB9;
+    border-color: none;
+    color: #305669;
+}
+#iBtn:active{
+    background-color: #8ABEB9;
+    border-color: none;
+    color: #284757;
+}
+.list{
+    display: flex;
+    margin: 1rem;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: #8abeb91b;
+    padding: 15px 20px;
+    border-radius: 15px;
+}
+.list p{
+    margin-right: auto;
+    font-size: large;
+    color: #B7E5CD;
+}
+.doBtn{
+    padding: 10px 15px;
+    background-color: #305669;
+    border: 2px solid #8ABEB9;
+    border-radius: 15px;
+    color: #B7E5CD;
+    transition: 0.5s ease;
+}
+.doBtn:hover{
+        background-color: #8ABEB9;
+        border-color: none;
+        color: #305669;
+}
+.delBtn{
+    padding: 10px 15px;
+    background-color: #6930304f;
+    border: 2px solid #be8a8a;
+    border-radius: 15px;
+    color: #e5b7b7;
+    transition: 0.5s ease;
+}
+.delBtn:hover{
+    background-color: #693030;
+        border-color: none;
+        color: #d9bcbc;
+}
