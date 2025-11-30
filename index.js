@@ -4,13 +4,11 @@ const ongoingTask = document.getElementById("ongoingTask");
 
 addBtn.addEventListener("click", () => {
     const taskS = document.getElementById("task").value.trim();
-    if (taskS === "") return; // prevent empty tasks
+    if (taskS === "") return; 
 
-    // Create task paragraph
     const newT = document.createElement("p");
     newT.textContent = taskS;
 
-    // Create buttons for this task
     const doBtn = document.createElement("button");
     const delBtn = document.createElement("button");
 
@@ -20,7 +18,6 @@ addBtn.addEventListener("click", () => {
     doBtn.classList.add("doBtn");
     delBtn.classList.add("delBtn");
 
-    // Create a container div for task + buttons
     const list = document.createElement("div");
     list.classList.add("list");
 
@@ -30,12 +27,10 @@ addBtn.addEventListener("click", () => {
 
     par.appendChild(list);
 
-    // Clear input
     document.getElementById("task").value = "";
 
-    // Add click events for the buttons
     delBtn.addEventListener("click", () => {
-        par.removeChild(list); // remove only this task
+        par.removeChild(list); 
     });
 
     doBtn.addEventListener("click", () => {
@@ -52,7 +47,7 @@ addBtn.addEventListener("click", () => {
         ongoingTask.appendChild(list2);
         par.removeChild(list);
         doneBtn.addEventListener("click", () => {
-            ongoingTask.removeChild(list2); // remove only this task
+            ongoingTask.removeChild(list2); 
         });
     });
 });
